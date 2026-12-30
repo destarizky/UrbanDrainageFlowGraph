@@ -1,0 +1,408 @@
+{
+  "id": "demo-area-1",
+  "name": "Kawasan Simulasi Drainase Kota Surabaya",
+  "center": [-7.3315, 112.7885],
+  "zoom": 15,
+  "nodes": [
+    {
+      "id": "N1",
+      "name": "Inlet Jl. Raya Utara",
+      "lat": -7.3290,
+      "lng": 112.7865,
+      "elevation": 12.5,
+      "type": "inlet",
+      "catchment_area_ha": 5.2
+    },
+    {
+      "id": "N2",
+      "name": "Inlet Perumahan Timur",
+      "lat": -7.3295,
+      "lng": 112.7905,
+      "elevation": 11.8,
+      "type": "inlet",
+      "catchment_area_ha": 4.8
+    },
+    {
+      "id": "N3",
+      "name": "Inlet Pasar Sentral",
+      "lat": -7.3305,
+      "lng": 112.7870,
+      "elevation": 11.2,
+      "type": "inlet",
+      "catchment_area_ha": 6.5
+    },
+    {
+      "id": "N4",
+      "name": "Inlet Kompleks Perkantoran",
+      "lat": -7.3300,
+      "lng": 112.7890,
+      "elevation": 11.5,
+      "type": "inlet",
+      "catchment_area_ha": 7.2
+    },
+    {
+      "id": "N5",
+      "name": "Junction A1",
+      "lat": -7.3298,
+      "lng": 112.7875,
+      "elevation": 10.8,
+      "type": "junction",
+      "catchment_area_ha": 2.3
+    },
+    {
+      "id": "N6",
+      "name": "Junction A2",
+      "lat": -7.3302,
+      "lng": 112.7885,
+      "elevation": 10.2,
+      "type": "junction",
+      "catchment_area_ha": 1.8
+    },
+    {
+      "id": "N7",
+      "name": "Junction B1",
+      "lat": -7.3310,
+      "lng": 112.7880,
+      "elevation": 9.5,
+      "type": "junction",
+      "catchment_area_ha": 2.1
+    },
+    {
+      "id": "N8",
+      "name": "Junction B2",
+      "lat": -7.3308,
+      "lng": 112.7895,
+      "elevation": 9.2,
+      "type": "junction",
+      "catchment_area_ha": 1.9
+    },
+    {
+      "id": "N9",
+      "name": "Junction C1",
+      "lat": -7.3315,
+      "lng": 112.7885,
+      "elevation": 8.5,
+      "type": "junction",
+      "catchment_area_ha": 2.5
+    },
+    {
+      "id": "N10",
+      "name": "Junction C2",
+      "lat": -7.3320,
+      "lng": 112.7890,
+      "elevation": 8.0,
+      "type": "junction",
+      "catchment_area_ha": 2.0
+    },
+    {
+      "id": "N11",
+      "name": "Junction D1",
+      "lat": -7.3325,
+      "lng": 112.7885,
+      "elevation": 7.2,
+      "type": "junction",
+      "catchment_area_ha": 1.5
+    },
+    {
+      "id": "N12",
+      "name": "Junction D2",
+      "lat": -7.3330,
+      "lng": 112.7890,
+      "elevation": 6.8,
+      "type": "junction",
+      "catchment_area_ha": 1.2
+    },
+    {
+      "id": "N13",
+      "name": "Junction E1",
+      "lat": -7.3335,
+      "lng": 112.7885,
+      "elevation": 6.0,
+      "type": "junction",
+      "catchment_area_ha": 1.0
+    },
+    {
+      "id": "N14",
+      "name": "Inlet Jl. Selatan Raya",
+      "lat": -7.3340,
+      "lng": 112.7870,
+      "elevation": 7.5,
+      "type": "inlet",
+      "catchment_area_ha": 4.5
+    },
+    {
+      "id": "N15",
+      "name": "Junction F1",
+      "lat": -7.3338,
+      "lng": 112.7880,
+      "elevation": 5.8,
+      "type": "junction",
+      "catchment_area_ha": 0.8
+    },
+    {
+      "id": "N16",
+      "name": "Junction F2",
+      "lat": -7.3342,
+      "lng": 112.7888,
+      "elevation": 5.2,
+      "type": "junction",
+      "catchment_area_ha": 0.9
+    },
+    {
+      "id": "N17",
+      "name": "Junction G1",
+      "lat": -7.3345,
+      "lng": 112.7885,
+      "elevation": 4.5,
+      "type": "junction",
+      "catchment_area_ha": 0.7
+    },
+    {
+      "id": "N18",
+      "name": "Pre-Outlet Junction",
+      "lat": -7.3348,
+      "lng": 112.7888,
+      "elevation": 3.8,
+      "type": "junction",
+      "catchment_area_ha": 0.5
+    },
+    {
+      "id": "N19",
+      "name": "Outlet Sungai Brantas",
+      "lat": -7.3352,
+      "lng": 112.7890,
+      "elevation": 2.5,
+      "type": "outlet",
+      "catchment_area_ha": 0.0
+    },
+    {
+      "id": "N20",
+      "name": "Inlet Mall Barat",
+      "lat": -7.3312,
+      "lng": 112.7860,
+      "elevation": 10.5,
+      "type": "inlet",
+      "catchment_area_ha": 5.8
+    },
+    {
+      "id": "N21",
+      "name": "Junction H1",
+      "lat": -7.3318,
+      "lng": 112.7868,
+      "elevation": 8.8,
+      "type": "junction",
+      "catchment_area_ha": 1.3
+    },
+    {
+      "id": "N22",
+      "name": "Junction H2",
+      "lat": -7.3328,
+      "lng": 112.7875,
+      "elevation": 7.0,
+      "type": "junction",
+      "catchment_area_ha": 1.1
+    }
+  ],
+  "edges": [
+    {
+      "id": "E1",
+      "source": "N1",
+      "target": "N5",
+      "capacity_m3s": 1.5,
+      "length_m": 180,
+      "coordinates": [[-7.3290, 112.7865], [-7.3298, 112.7875]]
+    },
+    {
+      "id": "E2",
+      "source": "N2",
+      "target": "N6",
+      "capacity_m3s": 1.3,
+      "length_m": 220,
+      "coordinates": [[-7.3295, 112.7905], [-7.3302, 112.7885]]
+    },
+    {
+      "id": "E3",
+      "source": "N3",
+      "target": "N7",
+      "capacity_m3s": 1.8,
+      "length_m": 150,
+      "coordinates": [[-7.3305, 112.7870], [-7.3310, 112.7880]]
+    },
+    {
+      "id": "E4",
+      "source": "N4",
+      "target": "N6",
+      "capacity_m3s": 2.0,
+      "length_m": 140,
+      "coordinates": [[-7.3300, 112.7890], [-7.3302, 112.7885]]
+    },
+    {
+      "id": "E5",
+      "source": "N5",
+      "target": "N6",
+      "capacity_m3s": 1.6,
+      "length_m": 160,
+      "coordinates": [[-7.3298, 112.7875], [-7.3302, 112.7885]]
+    },
+    {
+      "id": "E6",
+      "source": "N5",
+      "target": "N7",
+      "capacity_m3s": 1.4,
+      "length_m": 190,
+      "coordinates": [[-7.3298, 112.7875], [-7.3310, 112.7880]]
+    },
+    {
+      "id": "E7",
+      "source": "N6",
+      "target": "N8",
+      "capacity_m3s": 2.2,
+      "length_m": 170,
+      "coordinates": [[-7.3302, 112.7885], [-7.3308, 112.7895]]
+    },
+    {
+      "id": "E8",
+      "source": "N7",
+      "target": "N9",
+      "capacity_m3s": 2.0,
+      "length_m": 130,
+      "coordinates": [[-7.3310, 112.7880], [-7.3315, 112.7885]]
+    },
+    {
+      "id": "E9",
+      "source": "N8",
+      "target": "N10",
+      "capacity_m3s": 2.3,
+      "length_m": 160,
+      "coordinates": [[-7.3308, 112.7895], [-7.3320, 112.7890]]
+    },
+    {
+      "id": "E10",
+      "source": "N9",
+      "target": "N10",
+      "capacity_m3s": 2.1,
+      "length_m": 120,
+      "coordinates": [[-7.3315, 112.7885], [-7.3320, 112.7890]]
+    },
+    {
+      "id": "E11",
+      "source": "N9",
+      "target": "N11",
+      "capacity_m3s": 2.5,
+      "length_m": 110,
+      "coordinates": [[-7.3315, 112.7885], [-7.3325, 112.7885]]
+    },
+    {
+      "id": "E12",
+      "source": "N10",
+      "target": "N12",
+      "capacity_m3s": 2.6,
+      "length_m": 140,
+      "coordinates": [[-7.3320, 112.7890], [-7.3330, 112.7890]]
+    },
+    {
+      "id": "E13",
+      "source": "N11",
+      "target": "N13",
+      "capacity_m3s": 2.8,
+      "length_m": 110,
+      "coordinates": [[-7.3325, 112.7885], [-7.3335, 112.7885]]
+    },
+    {
+      "id": "E14",
+      "source": "N12",
+      "target": "N13",
+      "capacity_m3s": 2.7,
+      "length_m": 120,
+      "coordinates": [[-7.3330, 112.7890], [-7.3335, 112.7885]]
+    },
+    {
+      "id": "E15",
+      "source": "N14",
+      "target": "N15",
+      "capacity_m3s": 1.4,
+      "length_m": 140,
+      "coordinates": [[-7.3340, 112.7870], [-7.3338, 112.7880]]
+    },
+    {
+      "id": "E16",
+      "source": "N15",
+      "target": "N16",
+      "capacity_m3s": 1.6,
+      "length_m": 110,
+      "coordinates": [[-7.3338, 112.7880], [-7.3342, 112.7888]]
+    },
+    {
+      "id": "E17",
+      "source": "N13",
+      "target": "N16",
+      "capacity_m3s": 3.0,
+      "length_m": 130,
+      "coordinates": [[-7.3335, 112.7885], [-7.3342, 112.7888]]
+    },
+    {
+      "id": "E18",
+      "source": "N16",
+      "target": "N17",
+      "capacity_m3s": 3.2,
+      "length_m": 90,
+      "coordinates": [[-7.3342, 112.7888], [-7.3345, 112.7885]]
+    },
+    {
+      "id": "E19",
+      "source": "N17",
+      "target": "N18",
+      "capacity_m3s": 3.5,
+      "length_m": 100,
+      "coordinates": [[-7.3345, 112.7885], [-7.3348, 112.7888]]
+    },
+    {
+      "id": "E20",
+      "source": "N18",
+      "target": "N19",
+      "capacity_m3s": 4.0,
+      "length_m": 120,
+      "coordinates": [[-7.3348, 112.7888], [-7.3352, 112.7890]]
+    },
+    {
+      "id": "E21",
+      "source": "N20",
+      "target": "N21",
+      "capacity_m3s": 1.7,
+      "length_m": 160,
+      "coordinates": [[-7.3312, 112.7860], [-7.3318, 112.7868]]
+    },
+    {
+      "id": "E22",
+      "source": "N21",
+      "target": "N7",
+      "capacity_m3s": 1.5,
+      "length_m": 180,
+      "coordinates": [[-7.3318, 112.7868], [-7.3310, 112.7880]]
+    },
+    {
+      "id": "E23",
+      "source": "N21",
+      "target": "N22",
+      "capacity_m3s": 1.6,
+      "length_m": 150,
+      "coordinates": [[-7.3318, 112.7868], [-7.3328, 112.7875]]
+    },
+    {
+      "id": "E24",
+      "source": "N22",
+      "target": "N11",
+      "capacity_m3s": 1.8,
+      "length_m": 140,
+      "coordinates": [[-7.3328, 112.7875], [-7.3325, 112.7885]]
+    },
+    {
+      "id": "E25",
+      "source": "N22",
+      "target": "N15",
+      "capacity_m3s": 1.5,
+      "length_m": 130,
+      "coordinates": [[-7.3328, 112.7875], [-7.3338, 112.7880]]
+    }
+  ]
+}

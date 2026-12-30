@@ -1,0 +1,59 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 2097,
+  "totalDurationSec": 69.9,
+  "scenes": [
+    {
+      "id": "scene1",
+      "audioFile": "audio/scene1.mp3",
+      "text": "Setiap musim hujan, satu sumbatan kecil di saluran drainase bisa memicu banjir mendadak di tengah kota. Masalahnya, kita sering baru menyadarinya saat air sudah menggenang di jalanan.",
+      "audioDurationSec": 11.832,
+      "paddingSec": 0.8,
+      "totalDurationSec": 12.633,
+      "startFrame": 0,
+      "durationFrames": 379
+    },
+    {
+      "id": "scene2",
+      "audioFile": "audio/scene2.mp3",
+      "text": "Dari kegelisahan itu, lahirlah Urban Drainage Flow Graph. Tujuannya sederhana: membantu kita memahami ke mana air mengalir, dan mendeteksi titik rawan luapan lebih awal sebelum bencana terjadi.",
+      "audioDurationSec": 12.864,
+      "paddingSec": 0.8,
+      "totalDurationSec": 13.667,
+      "startFrame": 379,
+      "durationFrames": 410
+    },
+    {
+      "id": "scene3",
+      "audioFile": "audio/scene3.mp3",
+      "text": "Caranya? Aplikasi ini memadukan data cuaca real-time dari Open-Meteo dengan simulasi jaringan drainase interaktif. Pengguna bisa memilih kota mana saja di Indonesia, menguji skenario sumbatan secara instan, hingga menggambar dan memvalidasi jaringan saluran mereka sendiri langsung di peta.",
+      "audioDurationSec": 17.808,
+      "paddingSec": 0.8,
+      "totalDurationSec": 18.6,
+      "startFrame": 789,
+      "durationFrames": 558
+    },
+    {
+      "id": "scene4",
+      "audioFile": "audio/scene4.mp3",
+      "text": "Di balik layar, mesin simulasi berbasis Go dan Algoritma Kahn memastikan setiap aliran dihitung akurat secara berurutan, lalu divisualisasikan secara real-time di atas peta interaktif React dan Leaflet.",
+      "audioDurationSec": 11.616,
+      "paddingSec": 0.8,
+      "totalDurationSec": 12.4,
+      "startFrame": 1347,
+      "durationFrames": 372
+    },
+    {
+      "id": "scene5",
+      "audioFile": "audio/scene5.mp3",
+      "text": "Karena banjir bukan hanya soal seberapa deras hujan turun, tetapi seberapa siap kita memetakan dan mengantisipasinya. Urban Drainage Flow Graph—mengubah data menjadi langkah pencegahan.",
+      "audioDurationSec": 11.784,
+      "paddingSec": 0.8,
+      "totalDurationSec": 12.6,
+      "startFrame": 1719,
+      "durationFrames": 378
+    }
+  ]
+}
